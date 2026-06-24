@@ -1,0 +1,13 @@
+{
+  "ABC_RETAIL": {
+    "partner_id": "ABC001"
+  },
+
+  "XYZ_STORES": {
+    "partner_id": "XYZ001"
+  },
+
+  "MEGAMART": {
+    "partner_id": "MEGA001"
+  }
+}
